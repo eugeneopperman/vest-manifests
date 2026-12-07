@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedOn": "2026-08-23",
+  "generatedOn": "2026-12-07",
   "candidates": [
     {
       "id": "181d957982f290c0",
@@ -62,13 +62,109 @@
       "guessedValueCents": 20000,
       "status": "new",
       "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "ad014e431ae3b2ef",
+      "source": "doctorofcredit",
+      "sourceURL": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+      "headline": "Alliant Credit Union $200-$350 Checking Bonus",
+      "publishedOn": "2026-12-07",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": null,
+      "guessedValueCents": 35000,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "296d46aaccca28cb",
+      "source": "doctorofcredit",
+      "sourceURL": "https://www.doctorofcredit.com/navy-federal-credit-union-nfcu-cashrewards-credit-card-250-bonus-and-0-apr-on-balance-transfers/",
+      "headline": "Navy Federal Credit Union (NFCU) cashRewards Credit Card: $250 Bonus and 1.99% APR On Balance Transfers",
+      "publishedOn": "2026-12-07",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Navy Federal",
+      "guessedValueCents": 25000,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "015617c1cf34e428",
+      "source": "doctorofcredit",
+      "sourceURL": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
+      "headline": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
+      "publishedOn": "2026-12-07",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Citi",
+      "guessedValueCents": 20000,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "aa65b11566ca7548",
+      "source": "doctorofcredit",
+      "sourceURL": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+      "headline": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist & More",
+      "publishedOn": "2026-12-07",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Citi",
+      "guessedValueCents": null,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "47393184fce503c9",
+      "source": "nerdwallet",
+      "sourceURL": "https://www.nerdwallet.com/banking/learn/wells-fargo-savings-account-interest-rate",
+      "headline": "Wells Fargo Savings Interest Rate: How It Compares",
+      "publishedOn": "2026-12-03",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Wells Fargo",
+      "guessedValueCents": null,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "b463189a0940152a",
+      "source": "nerdwallet",
+      "sourceURL": "https://www.nerdwallet.com/banking/learn/truist-savings-account-interest-rate",
+      "headline": "Truist Savings Interest Rate: How It Compares",
+      "publishedOn": "2026-12-03",
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Truist",
+      "guessedValueCents": null,
+      "status": "new",
+      "note": "Lead only \u2014 nobody has read these terms. Open the issuer's own page before publishing."
+    },
+    {
+      "id": "ac198f3f89060838",
+      "source": "chase-checking",
+      "sourceURL": "https://www.chase.com/personal/checking",
+      "headline": "Chase \u2014 checking offers \u2014 page changed",
+      "publishedOn": null,
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Chase",
+      "guessedValueCents": null,
+      "status": "new",
+      "note": "The page's visible text changed. That is not an offer \u2014 it may be a layout tweak. Open it and see."
+    },
+    {
+      "id": "062386ca51c05328",
+      "source": "capitalone-checking",
+      "sourceURL": "https://www.capitalone.com/bank/checking-accounts/",
+      "headline": "Capital One \u2014 checking offers \u2014 page changed",
+      "publishedOn": null,
+      "seenOn": "2026-12-07",
+      "guessedInstitution": "Capital One",
+      "guessedValueCents": null,
+      "status": "new",
+      "note": "The page's visible text changed. That is not an offer \u2014 it may be a layout tweak. Open it and see."
     }
   ],
   "dismissed": [
     "a7b452169807bc2e"
   ],
   "pageHashes": {
-    "chase-checking": "38f47fba69e5a17726655251cae42fb78f7c79853c01341e09b3c8a64c911119",
-    "capitalone-checking": "38de587f823fd7263a07537c1285880fa0082f4b4953135f29fca2bc75fb95fb"
+    "chase-checking": "5fa88ab8686b4e65edb3edc4bc17fc2fbd71b11278548988373ade53e4a19fb3",
+    "capitalone-checking": "2d953bc14ee5c613796951b9a2c03b1503adbd100215041fc77ab2e6db3709bb"
   }
 }
